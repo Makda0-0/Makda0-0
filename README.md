@@ -17,7 +17,7 @@
 
 🔭 Working on: Full-stack web applications and Unity game projects
 
-🎯 2026 Goals:
+🎯 2027 Goals:
 - Build and deploy a production-grade full-stack app
 - Create and publish my first Unity game
 - Contribute to open-source projects
